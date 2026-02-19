@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-02-19T06:57:10Z",
+  "repository": "SCHUNK-SE-Co-KG/2DGrasping_Discovery_GUI",
+  "dependencies_scanned": 2,
+  "vulnerabilities_found": 0,
+  "high_severity_count": 0,
+  "dependencies": [
+    {
+      "name": "wxWidgets",
+      "version": "",
+      "ecosystem": "CMake",
+      "source": "tools\\CMakeLists.txt",
+      "upstream_repo": "wxWidgets/wxWidgets"
+    },
+    {
+      "name": "rcdiscover",
+      "version": "",
+      "ecosystem": "GitHub",
+      "source": "upstream-fork",
+      "upstream_repo": "roboception/rcdiscover"
+    }
+  ],
+  "vulnerabilities": []
+}
